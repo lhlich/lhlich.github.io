@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>November 27, 2026 — Quant Options Playbook</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav class="topnav">
+    <a href="../index.html" class="nav-logo">Quant Options Playbook</a>
+    <div class="nav-spacer"></div>
+    <a href="../index.html">Strategy</a>
+    <a href="index.html">Briefs</a>
+  </nav>
+
+  <main>
+    <!-- Brief header card -->
+    <div class="brief-header">
+      <div class="brief-header-main">
+        <div style="font-family:var(--mono);font-size:0.7rem;color:var(--text-dim);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:0.4rem">Weekly Brief</div>
+        <h1 class="glow-text" style="font-size:1.6rem;margin-bottom:0.4rem">November 27, 2026</h1>
+        <div class="brief-meta">Regime: 2025+</div>
+      </div>
+      <div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start">
+        <div style="text-align:center">
+          <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-dim);margin-bottom:0.2rem">VIX</div>
+          <div style="font-family:var(--mono);font-size:2rem;font-weight:700;color:var(--gold);line-height:1">24.74</div>
+        </div>
+        <div style="text-align:center">
+          <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-dim);margin-bottom:0.4rem">Circuit Breaker</div>
+          <div style="font-size:0.9rem;font-weight:600">🟢 Clear</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="brief-body">
+<blockquote><strong>Public version</strong> — open position sizes and realized P&L redacted.</blockquote>
+<blockquote>Candidate trades, VIX data, and percentage figures are fully shown.</blockquote>
+<blockquote>Not financial advice.</blockquote>
+<br>
+<h1>Quant Options Playbook — Daily Brief</h1>
+<p><strong>Brief date:</strong> November 27, 2026</p>
+<p><strong>Generated:</strong> 2026-11-27 02:43</p>
+<p><strong>Regime:</strong> 2025+</p>
+<br>
+<hr>
+<br>
+<h2>Market Snapshot</h2>
+<br>
+<table class="data-table"><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>
+<tr><td>VIX (latest)</td><td>24.74 (2026-11-27)</td></tr>
+<tr><td>VIX 4-week avg</td><td>23.87</td></tr>
+<tr><td>VIX trend</td><td>Falling ↓</td></tr>
+<tr><td>Data freshness</td><td>Fresh: latest 2026-11-27, oldest 2026-11-25, max lag 2 trading days</td></tr>
+<tr><td>Trend guard</td><td>Underlying trend guard active (SPY 20d, QQQ 31d below 21d MA)</td></tr>
+<tr><td>Circuit breaker</td><td>🟢 Clear</td></tr>
+<tr><td>Days below 21-day MA</td><td>31</td></tr>
+</tbody></table>
+<br>
+<p><strong>Regime note:</strong> Vol regime: Reduce 50%. Size multiplier: 0.5x standard.</p>
+<br>
+<table class="data-table"><thead><tr><th>Model Feature</th><th>Value</th></tr></thead><tbody>
+<tr><td>Composite regime</td><td>Stress (risk 99.2/100)</td></tr>
+<tr><td>Vol regime</td><td>High vol · VIX rank 98%</td></tr>
+<tr><td>Trend regime</td><td>Bearish</td></tr>
+<tr><td>SPY / QQQ 52w drawdown</td><td>-8.0% / -16.6%</td></tr>
+<tr><td>SPY / QQQ realized vol</td><td>31.0% / 46.8%</td></tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h2>Entry Gate</h2>
+<br>
+<p><strong>Entry OK — VIX 22–28 · Reduce 50% · target ~$303/contract · ~12.4% yield</strong></p>
+<br>
+<hr>
+<br>
+<h2>Candidate Trades</h2>
+<br>
+<table class="data-table"><thead><tr><th>Rank</th><th>Ticker</th><th>DTE</th><th>OTM</th><th>Strike</th><th>Prem</th><th>Src</th><th>Sized Notional</th><th>Delta</th><th>WR%</th><th>Sized Loss</th><th>Raw Loss</th><th>Ann Yield</th><th>E[ann]</th><th>Signal</th><th>Note</th></tr></thead><tbody>
+<tr><td>—</td><td>TQQQ</td><td>7DTE</td><td>ATM</td><td>$45.28</td><td>$2.07</td><td>Model</td><td>$2.3k</td><td>47.4%</td><td>69%</td><td>-3.9%</td><td>-7.8%</td><td>928.5%</td><td>175.3%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>TQQQ</td><td>14DTE</td><td>ATM</td><td>$45.28</td><td>$2.83</td><td>Model</td><td>$2.3k</td><td>46.4%</td><td>77%</td><td>-7.3%</td><td>-14.7%</td><td>387.0%</td><td>126.0%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>UPRO</td><td>14DTE</td><td>ATM</td><td>$116.80</td><td>$6.39</td><td>Model</td><td>$5.8k</td><td>46.7%</td><td>71%</td><td>-6.0%</td><td>-12.1%</td><td>300.8%</td><td>75.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>SPY</td><td>7DTE</td><td>ATM</td><td>$716.70</td><td>$10.03</td><td>Model</td><td>$35.8k</td><td>48.3%</td><td>73%</td><td>-1.5%</td><td>-3.0%</td><td>106.5%</td><td>37.8%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>QQQ</td><td>14DTE</td><td>ATM</td><td>$633.93</td><td>$12.05</td><td>Model</td><td>$31.7k</td><td>47.6%</td><td>83%</td><td>-2.6%</td><td>-5.2%</td><td>63.4%</td><td>33.9%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>QQQ</td><td>7DTE</td><td>ATM</td><td>$633.93</td><td>$8.87</td><td>Model</td><td>$31.7k</td><td>48.3%</td><td>71%</td><td>-1.6%</td><td>-3.1%</td><td>106.5%</td><td>31.9%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>SPY</td><td>14DTE</td><td>ATM</td><td>$716.70</td><td>$13.62</td><td>Model</td><td>$35.8k</td><td>47.6%</td><td>76%</td><td>-2.1%</td><td>-4.1%</td><td>63.4%</td><td>27.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
+<tr><td>—</td><td>SPY</td><td>7DTE</td><td>5% OTM</td><td>$680.87</td><td>$1.46</td><td>Model</td><td>$34.0k</td><td>10.1%</td><td>90%</td><td>-2.0%</td><td>-2.0%</td><td>11.8%</td><td>-0.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; low-sample bucket; conservative cap; synthetic model</td></tr>
+<tr><td>—</td><td>QQQ</td><td>7DTE</td><td>5% OTM</td><td>$602.23</td><td>$1.29</td><td>Model</td><td>$30.1k</td><td>10.1%</td><td>90%</td><td>-2.0%</td><td>-2.0%</td><td>11.8%</td><td>-0.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; low-sample bucket; conservative cap; synthetic model</td></tr>
+</tbody></table>
+<br>
+<p><em>Eligible candidates pass: VIX gate · strategy delta cap · premium ≥ minimum · current market data · live-chain quality gates · current playbook risk stage. Skipped rows show hard-gate reasons.</em></p>
+<br>
+<hr>
+<br>
+<h2>Risk Controls</h2>
+<br>
+<h3>Sensitivity</h3>
+<br>
+<table class="data-table"><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>
+<tr><td>Baseline</td><td>VIX 24.74 on 2026-11-27</td></tr>
+<tr><td>Eligible candidates</td><td>0</td></tr>
+<tr><td>Robust / Watch / Fragile</td><td>0 / 0 / 0</td></tr>
+<tr><td>Positive under combined stress</td><td>0</td></tr>
+</tbody></table>
+<br>
+<h3>Crash Playbook</h3>
+<br>
+<table class="data-table"><thead><tr><th>Control</th><th>Rule</th></tr></thead><tbody>
+<tr><td>Stage</td><td>Secondary Breaker</td></tr>
+<tr><td>Latest state</td><td>VIX 28.29 · risk 99.2/100 · Stress</td></tr>
+<tr><td>Active triggers</td><td>Secondary circuit breaker: VIX >= 25 and trend below 21d MA for 10+ days; Stress: VIX >= 28; Regime model crisis watch: risk score >= 75; Drawdown trigger: SPY <= -10% or QQQ <= -15% from 52w high</td></tr>
+<tr><td>Entry rule</td><td>No new entries. Manage open risk only.</td></tr>
+<tr><td>Forbidden</td><td>No new short puts. No leveraged ETF entries.</td></tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h2>Open Positions</h2>
+<br>
+<p>_No open positions file supplied. Add --positions <file.csv> to include._</p>
+<br>
+<p><em>Positions flagged for 50% profit target are marked ✓ Close.</em></p>
+<br>
+<hr>
+<br>
+<h2>Closed This Week</h2>
+<br>
+<p>_Supply a closed-trades CSV or enter manually._</p>
+<br>
+<hr>
+<br>
+<h2>Portfolio Summary</h2>
+<br>
+<table class="data-table"><thead><tr><th>Metric</th><th>This Week</th><th>4-Week Avg</th><th>Backtest Baseline</th></tr></thead><tbody>
+<tr><td>Realized P&L (%)</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Unrealized P&L (%)</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Active notional ($)</td><td>—</td><td>—</td><td>—</td></tr>
+<tr><td>Win rate (open/close)</td><td>—</td><td>—</td><td>96.1%</td></tr>
+<tr><td>Median days held</td><td>—</td><td>—</td><td>9</td></tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h2>Regime Performance Reference (Backtest)</h2>
+<br>
+<table class="data-table"><thead><tr><th>Regime</th><th>Ticker</th><th>DTE</th><th>Trades</th><th>Win%</th><th>Med Yield/yr</th><th>Avg VIX</th></tr></thead><tbody>
+<tr><td>2015-16 Normal</td><td>SPY</td><td>35</td><td>26</td><td>92.3%</td><td>29.3%</td><td>21.6</td></tr>
+<tr><td>2017-18 Bull</td><td>SPY</td><td>35</td><td>32</td><td>100.0%</td><td>25.4%</td><td>18.9</td></tr>
+<tr><td>2018 Q4 Selloff</td><td>SPY</td><td>35</td><td>11</td><td>90.9%</td><td>17.1%</td><td>20.4</td></tr>
+<tr><td>2019 Recovery</td><td>SPY</td><td>35</td><td>36</td><td>100.0%</td><td>16.6%</td><td>16.8</td></tr>
+<tr><td>2020 Recovery</td><td>SPY</td><td>35</td><td>37</td><td>100.0%</td><td>12.7%</td><td>28.5</td></tr>
+<tr><td>2021 Bull</td><td>SPY</td><td>35</td><td>52</td><td>98.1%</td><td>12.9%</td><td>19.8</td></tr>
+<tr><td>2022 Bear</td><td>SPY</td><td>35</td><td>39</td><td>79.5%</td><td>14.9%</td><td>24.4</td></tr>
+<tr><td>2023 Recovery</td><td>SPY</td><td>35</td><td>51</td><td>100.0%</td><td>12.8%</td><td>16.8</td></tr>
+<tr><td>2024 Aug Flash</td><td>SPY</td><td>35</td><td>4</td><td>100.0%</td><td>17.4%</td><td>22.5</td></tr>
+<tr><td>2024 Bull</td><td>SPY</td><td>35</td><td>31</td><td>100.0%</td><td>5.6%</td><td>14.0</td></tr>
+<tr><td>2024 Recovery</td><td>SPY</td><td>35</td><td>18</td><td>100.0%</td><td>14.6%</td><td>17.4</td></tr>
+<tr><td>2025+</td><td>SPY</td><td>35</td><td>91</td><td>97.8%</td><td>14.0%</td><td>18.2</td></tr>
+<tr><td>COVID Crash</td><td>SPY</td><td>35</td><td>7</td><td>57.1%</td><td>10.9%</td><td>19.8</td></tr>
+</tbody></table>
+<br>
+<hr>
+<br>
+<h2>Rule Violations / Flags</h2>
+<br>
+<li>Crash playbook stage: Secondary Breaker</li>
+<li>Regime model: Stress risk score 99.2/100</li>
+<br>
+<hr>
+<br>
+<h2>Next Actions</h2>
+<br>
+<li>Review candidate trades and eligibility gates for the next trading session.</li>
+<li>Set limit orders at mid-market for each contract.</li>
+<li>Check open positions — close any at 50% profit target.</li>
+<li>Refresh the brief after each trading day's close.</li>
+<br>
+<hr>
+<br>
+<h2>Market News This Week</h2>
+<br>
+<p><em>Source: Yahoo Finance RSS</em></p>
+<br>
+<li><strong>SPY</strong> — Dave Ramsey Is 66 and Owns Zero Bonds. Should Retirees Follow Him? <a href="https://247wallst.com/personal-finance/2026/11/26/dave-ramsey-is-66-and-owns-zero-bonds-should-retirees-follow-him/?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>SPY</strong> — SPDR S&P 500 ETF (SPY) Sells $400.1 Million of Apple on Nov. 24 <a href="https://finance.yahoo.com/markets/stocks/articles/spdr-p-500-etf-spy-110357521.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>SPY</strong> — Own Palo Alto Stock? Watch Its Deferred Revenue <a href="https://www.trefis.com/stock/panw/articles/629187/own-palo-alto-stock-watch-its-deferred-revenue/2026-11-26?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>QQQ</strong> — Invesco QQQ Trust (QQQ) Buys $187.4 Million More Apple on Tuesday <a href="https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-trust-qqq-buys-110402435.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>QQQ</strong> — ETFs Are Buying SanDisk (SNDK) on Nov. 24 <a href="https://finance.yahoo.com/markets/stocks/articles/etfs-buying-sandisk-sndk-nov-110203043.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>QQQ</strong> — Netflix (NFLX) Sees $21.5 Million in Net ETF Buying on Nov. 24 <a href="https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-sees-21-5-110142773.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>UPRO</strong> — UPRO: The One Rule You Need to Know Before Buying This 3X S&P 500 ETF <a href="https://247wallst.com/investing/etf/2026/07/27/upro-the-one-rule-you-need-to-know-before-buying-this-3x-sp-500-etf/?.tsrc=rss">↗</a> · Mon, 27 Jul 2026</li>
+<li><strong>UPRO</strong> — Leveraged ETFs in 2026: How They Work, the Best Funds, and the Risks You Can't Ignore <a href="http://www.etf.com/sections/news/leveraged-etfs-2026-how-they-work-best-funds-and-risks-you-cant-ignore?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss">↗</a> · Wed, 15 Jul 2026</li>
+<li><strong>UPRO</strong> — Analyst Reveals How $200 Billion in Leveraged ETFs Could Amplify the Next Market Selloff <a href="https://247wallst.com/investing/2026/07/10/analyst-reveals-how-200-billion-in-leveraged-etfs-could-amplify-the-next-market-selloff/?.tsrc=rss">↗</a> · Fri, 10 Jul 2026</li>
+<li><strong>TQQQ</strong> — Proshares Trust (TQQQ) Sells Apple and Nvidia on Nov. 23 <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-sells-apple-110547396.html?.tsrc=rss">↗</a> · Wed, 25 Nov 2026</li>
+<li><strong>TQQQ</strong> — What ProShares Trust (TQQQ) Bought: Apple Leads on Friday <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110432486.html?.tsrc=rss">↗</a> · Tue, 24 Nov 2026</li>
+<li><strong>TQQQ</strong> — What Proshares Trust (TQQQ) Bought: Apple Leads on Nov. 19 <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110504306.html?.tsrc=rss">↗</a> · Mon, 23 Nov 2026</li>
+<br>
+<hr>
+<br>
+<p>*This brief is generated automatically by generate_brief.py from local data files.</p>
+<p>Public version strips position sizes and dollar amounts — see sanitized/ folder.*</p>
+    </div>
+
+    <p class="footnote" style="margin-top:3rem">
+      Public version — dollar amounts and position sizes redacted.<br>
+      Data: yfinance · Black-Scholes synthetic pricing · Not financial advice.
+    </p>
+  </main>
+
+  <footer>
+    <a href="index.html">← All Briefs</a> &nbsp;·&nbsp;
+    <a href="../index.html">Strategy Overview</a>
+  </footer>
+</body>
+</html>

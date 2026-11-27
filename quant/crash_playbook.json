@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-19T14:31:42",
+  "generated_at": "2026-11-27T02:43:03",
   "current_stage": "Secondary Breaker",
   "latest": {
-    "date": "2026-11-19",
-    "vix": 28.44,
-    "risk_score": 98.5,
+    "date": "2026-11-25",
+    "vix": 28.29,
+    "risk_score": 99.2,
     "vol_regime": "High vol",
     "trend_regime": "Bearish",
     "composite_regime": "Stress",
-    "SPY_drawdown_252_pct": -8.1,
-    "QQQ_drawdown_252_pct": -15.1,
-    "SPY_days_below_ma21": 16,
-    "QQQ_days_below_ma21": 27
+    "SPY_drawdown_252_pct": -8.0,
+    "QQQ_drawdown_252_pct": -16.6,
+    "SPY_days_below_ma21": 20,
+    "QQQ_days_below_ma21": 31
   },
   "active_triggers": [
     "Secondary circuit breaker: VIX >= 25 and trend below 21d MA for 10+ days",
