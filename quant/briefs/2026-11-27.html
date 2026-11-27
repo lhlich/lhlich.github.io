@@ -25,7 +25,7 @@
       <div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:flex-start">
         <div style="text-align:center">
           <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-dim);margin-bottom:0.2rem">VIX</div>
-          <div style="font-family:var(--mono);font-size:2rem;font-weight:700;color:var(--gold);line-height:1">24.74</div>
+          <div style="font-family:var(--mono);font-size:2rem;font-weight:700;color:var(--gold);line-height:1">23.81</div>
         </div>
         <div style="text-align:center">
           <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-dim);margin-bottom:0.4rem">Circuit Breaker</div>
@@ -41,7 +41,7 @@
 <br>
 <h1>Quant Options Playbook — Daily Brief</h1>
 <p><strong>Brief date:</strong> November 27, 2026</p>
-<p><strong>Generated:</strong> 2026-11-27 02:43</p>
+<p><strong>Generated:</strong> 2026-11-27 14:31</p>
 <p><strong>Regime:</strong> 2025+</p>
 <br>
 <hr>
@@ -49,23 +49,23 @@
 <h2>Market Snapshot</h2>
 <br>
 <table class="data-table"><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>
-<tr><td>VIX (latest)</td><td>24.74 (2026-11-27)</td></tr>
-<tr><td>VIX 4-week avg</td><td>23.87</td></tr>
+<tr><td>VIX (latest)</td><td>23.81 (2026-11-27)</td></tr>
+<tr><td>VIX 4-week avg</td><td>23.82</td></tr>
 <tr><td>VIX trend</td><td>Falling ↓</td></tr>
-<tr><td>Data freshness</td><td>Fresh: latest 2026-11-27, oldest 2026-11-25, max lag 2 trading days</td></tr>
-<tr><td>Trend guard</td><td>Underlying trend guard active (SPY 20d, QQQ 31d below 21d MA)</td></tr>
+<tr><td>Data freshness</td><td>Fresh: latest 2026-11-27, oldest 2026-11-27, max lag 0 trading days</td></tr>
+<tr><td>Trend guard</td><td>Underlying trend guard active (SPY 21d, QQQ 32d below 21d MA)</td></tr>
 <tr><td>Circuit breaker</td><td>🟢 Clear</td></tr>
-<tr><td>Days below 21-day MA</td><td>31</td></tr>
+<tr><td>Days below 21-day MA</td><td>32</td></tr>
 </tbody></table>
 <br>
 <p><strong>Regime note:</strong> Vol regime: Reduce 50%. Size multiplier: 0.5x standard.</p>
 <br>
 <table class="data-table"><thead><tr><th>Model Feature</th><th>Value</th></tr></thead><tbody>
-<tr><td>Composite regime</td><td>Stress (risk 99.2/100)</td></tr>
-<tr><td>Vol regime</td><td>High vol · VIX rank 98%</td></tr>
+<tr><td>Composite regime</td><td>Stress (risk 95.2/100)</td></tr>
+<tr><td>Vol regime</td><td>Elevated vol · VIX rank 88%</td></tr>
 <tr><td>Trend regime</td><td>Bearish</td></tr>
-<tr><td>SPY / QQQ 52w drawdown</td><td>-8.0% / -16.6%</td></tr>
-<tr><td>SPY / QQQ realized vol</td><td>31.0% / 46.8%</td></tr>
+<tr><td>SPY / QQQ 52w drawdown</td><td>-6.5% / -14.3%</td></tr>
+<tr><td>SPY / QQQ realized vol</td><td>31.6% / 48.0%</td></tr>
 </tbody></table>
 <br>
 <hr>
@@ -79,15 +79,16 @@
 <h2>Candidate Trades</h2>
 <br>
 <table class="data-table"><thead><tr><th>Rank</th><th>Ticker</th><th>DTE</th><th>OTM</th><th>Strike</th><th>Prem</th><th>Src</th><th>Sized Notional</th><th>Delta</th><th>WR%</th><th>Sized Loss</th><th>Raw Loss</th><th>Ann Yield</th><th>E[ann]</th><th>Signal</th><th>Note</th></tr></thead><tbody>
-<tr><td>—</td><td>TQQQ</td><td>7DTE</td><td>ATM</td><td>$45.28</td><td>$2.07</td><td>Model</td><td>$2.3k</td><td>47.4%</td><td>69%</td><td>-3.9%</td><td>-7.8%</td><td>928.5%</td><td>175.3%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>TQQQ</td><td>14DTE</td><td>ATM</td><td>$45.28</td><td>$2.83</td><td>Model</td><td>$2.3k</td><td>46.4%</td><td>77%</td><td>-7.3%</td><td>-14.7%</td><td>387.0%</td><td>126.0%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>UPRO</td><td>14DTE</td><td>ATM</td><td>$116.80</td><td>$6.39</td><td>Model</td><td>$5.8k</td><td>46.7%</td><td>71%</td><td>-6.0%</td><td>-12.1%</td><td>300.8%</td><td>75.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>SPY</td><td>7DTE</td><td>ATM</td><td>$716.70</td><td>$10.03</td><td>Model</td><td>$35.8k</td><td>48.3%</td><td>73%</td><td>-1.5%</td><td>-3.0%</td><td>106.5%</td><td>37.8%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>QQQ</td><td>14DTE</td><td>ATM</td><td>$633.93</td><td>$12.05</td><td>Model</td><td>$31.7k</td><td>47.6%</td><td>83%</td><td>-2.6%</td><td>-5.2%</td><td>63.4%</td><td>33.9%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>QQQ</td><td>7DTE</td><td>ATM</td><td>$633.93</td><td>$8.87</td><td>Model</td><td>$31.7k</td><td>48.3%</td><td>71%</td><td>-1.6%</td><td>-3.1%</td><td>106.5%</td><td>31.9%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>SPY</td><td>14DTE</td><td>ATM</td><td>$716.70</td><td>$13.62</td><td>Model</td><td>$35.8k</td><td>47.6%</td><td>76%</td><td>-2.1%</td><td>-4.1%</td><td>63.4%</td><td>27.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; synthetic model</td></tr>
-<tr><td>—</td><td>SPY</td><td>7DTE</td><td>5% OTM</td><td>$680.87</td><td>$1.46</td><td>Model</td><td>$34.0k</td><td>10.1%</td><td>90%</td><td>-2.0%</td><td>-2.0%</td><td>11.8%</td><td>-0.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; low-sample bucket; conservative cap; synthetic model</td></tr>
-<tr><td>—</td><td>QQQ</td><td>7DTE</td><td>5% OTM</td><td>$602.23</td><td>$1.29</td><td>Model</td><td>$30.1k</td><td>10.1%</td><td>90%</td><td>-2.0%</td><td>-2.0%</td><td>11.8%</td><td>-0.4%</td><td>⚠ Skip</td><td>no fresh live chain; Secondary Breaker: no new entries; low-sample bucket; conservative cap; synthetic model</td></tr>
+<tr><td>—</td><td>TQQQ</td><td>7DTE</td><td>ATM</td><td>$49.00</td><td>$3.04</td><td>Chain</td><td>$2.5k</td><td>47.8%</td><td>76%</td><td>-4.9%</td><td>-8.8%</td><td>2219%</td><td>505.9%</td><td>⚠ Skip</td><td>low OI 0; Crisis Watch: no new entries; live chain mid; model -27%</td></tr>
+<tr><td>—</td><td>UPRO</td><td>14DTE</td><td>ATM</td><td>$123.00</td><td>$7.35</td><td>Chain</td><td>$6.2k</td><td>47.7%</td><td>80%</td><td>-5.4%</td><td>-10.3%</td><td>354.1%</td><td>158.3%</td><td>⚠ Skip</td><td>wide spread 31%; low OI 14; Crisis Watch: no new entries; live chain mid; model -9%</td></tr>
+<tr><td>—</td><td>TQQQ</td><td>14DTE</td><td>ATM</td><td>$49.00</td><td>$3.52</td><td>Chain</td><td>$2.5k</td><td>46.9%</td><td>71%</td><td>-5.6%</td><td>-9.8%</td><td>511.8%</td><td>140.6%</td><td>⚠ Skip</td><td>Crisis Watch: no new entries; live chain mid; model -14%</td></tr>
+<tr><td>—</td><td>QQQ</td><td>7DTE</td><td>ATM</td><td>$651.00</td><td>$12.04</td><td>Chain</td><td>$32.5k</td><td>48.4%</td><td>82%</td><td>-1.9%</td><td>-3.1%</td><td>159.9%</td><td>81.7%</td><td>⚠ Skip</td><td>low OI 0; Crisis Watch: no new entries; live chain mid; model -27%</td></tr>
+<tr><td>—</td><td>QQQ</td><td>14DTE</td><td>ATM</td><td>$651.00</td><td>$16.05</td><td>Chain</td><td>$32.5k</td><td>47.7%</td><td>81%</td><td>-2.4%</td><td>-4.0%</td><td>88.7%</td><td>49.1%</td><td>⚠ Skip</td><td>low OI 0; Crisis Watch: no new entries; live chain mid; model -26%</td></tr>
+<tr><td>—</td><td>SPY</td><td>7DTE</td><td>ATM</td><td>$728.00</td><td>$8.38</td><td>Chain</td><td>$36.4k</td><td>47.6%</td><td>74%</td><td>-1.0%</td><td>-1.9%</td><td>81.7%</td><td>36.3%</td><td>⚠ Skip</td><td>Crisis Watch: no new entries; live chain mid; model +15%</td></tr>
+<tr><td>—</td><td>SPY</td><td>14DTE</td><td>ATM</td><td>$728.00</td><td>$11.46</td><td>Chain</td><td>$36.4k</td><td>47.0%</td><td>85%</td><td>-2.1%</td><td>-4.1%</td><td>50.2%</td><td>30.1%</td><td>⚠ Skip</td><td>Crisis Watch: no new entries; live chain mid; model +15%</td></tr>
+<tr><td>—</td><td>QQQ</td><td>7DTE</td><td>5% OTM</td><td>$618.00</td><td>$3.17</td><td>Chain</td><td>$30.9k</td><td>14.7%</td><td>93%</td><td>-0.9%</td><td>-1.7%</td><td>30.5%</td><td>24.2%</td><td>⚠ Skip</td><td>low OI 0; Crisis Watch: no new entries; live chain mid; model -65%</td></tr>
+<tr><td>—</td><td>SPY</td><td>14DTE</td><td>5% OTM</td><td>$690.00</td><td>$3.10</td><td>Chain</td><td>$34.5k</td><td>13.5%</td><td>90%</td><td>-2.9%</td><td>-5.8%</td><td>12.4%</td><td>3.0%</td><td>⚠ Skip</td><td>Crisis Watch: no new entries; low-sample bucket; conservative cap; live chain mid; model +3%</td></tr>
+<tr><td>—</td><td>SPY</td><td>7DTE</td><td>5% OTM</td><td>$690.00</td><td>$1.19</td><td>Chain</td><td>$34.5k</td><td>7.1%</td><td>90%</td><td>-2.0%</td><td>-2.0%</td><td>9.4%</td><td>-2.3%</td><td>⚠ Skip</td><td>Crisis Watch: no new entries; low-sample bucket; conservative cap; live chain mid; model -7%</td></tr>
 </tbody></table>
 <br>
 <p><em>Eligible candidates pass: VIX gate · strategy delta cap · premium ≥ minimum · current market data · live-chain quality gates · current playbook risk stage. Skipped rows show hard-gate reasons.</em></p>
@@ -99,7 +100,7 @@
 <h3>Sensitivity</h3>
 <br>
 <table class="data-table"><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>
-<tr><td>Baseline</td><td>VIX 24.74 on 2026-11-27</td></tr>
+<tr><td>Baseline</td><td>VIX 23.81 on 2026-11-27</td></tr>
 <tr><td>Eligible candidates</td><td>0</td></tr>
 <tr><td>Robust / Watch / Fragile</td><td>0 / 0 / 0</td></tr>
 <tr><td>Positive under combined stress</td><td>0</td></tr>
@@ -108,11 +109,11 @@
 <h3>Crash Playbook</h3>
 <br>
 <table class="data-table"><thead><tr><th>Control</th><th>Rule</th></tr></thead><tbody>
-<tr><td>Stage</td><td>Secondary Breaker</td></tr>
-<tr><td>Latest state</td><td>VIX 28.29 · risk 99.2/100 · Stress</td></tr>
-<tr><td>Active triggers</td><td>Secondary circuit breaker: VIX >= 25 and trend below 21d MA for 10+ days; Stress: VIX >= 28; Regime model crisis watch: risk score >= 75; Drawdown trigger: SPY <= -10% or QQQ <= -15% from 52w high</td></tr>
-<tr><td>Entry rule</td><td>No new entries. Manage open risk only.</td></tr>
-<tr><td>Forbidden</td><td>No new short puts. No leveraged ETF entries.</td></tr>
+<tr><td>Stage</td><td>Crisis Watch</td></tr>
+<tr><td>Latest state</td><td>VIX 23.81 · risk 95.2/100 · Stress</td></tr>
+<tr><td>Active triggers</td><td>Caution: VIX >= 22; Regime model crisis watch: risk score >= 75</td></tr>
+<tr><td>Entry rule</td><td>No new entries until volatility and trend stabilize.</td></tr>
+<tr><td>Forbidden</td><td>No new puts, no rolling down for extra credit, no leveraged entries.</td></tr>
 </tbody></table>
 <br>
 <hr>
@@ -165,8 +166,8 @@
 <br>
 <h2>Rule Violations / Flags</h2>
 <br>
-<li>Crash playbook stage: Secondary Breaker</li>
-<li>Regime model: Stress risk score 99.2/100</li>
+<li>Crash playbook stage: Crisis Watch</li>
+<li>Regime model: Stress risk score 95.2/100</li>
 <br>
 <hr>
 <br>
@@ -183,18 +184,18 @@
 <br>
 <p><em>Source: Yahoo Finance RSS</em></p>
 <br>
+<li><strong>SPY</strong> — SoFi’s 500-Stock ETF Doesn’t Weight Strictly by Size. SFY Tilts America’s Biggest Companies Toward Growth <a href="https://247wallst.com/investing/etf/2026/11/27/sofis-500-stock-etf-doesnt-weight-strictly-by-size-sfy-tilts-americas-biggest-companies-toward-growth/?.tsrc=rss">↗</a> · Fri, 27 Nov 2026</li>
+<li><strong>SPY</strong> — Should State Street SPDR S&P 500 ETF Trust (SPY) Be on Your Investing Radar? <a href="https://finance.yahoo.com/markets/stocks/articles/state-street-spdr-p-500-102002352.html?.tsrc=rss">↗</a> · Fri, 27 Nov 2026</li>
 <li><strong>SPY</strong> — Dave Ramsey Is 66 and Owns Zero Bonds. Should Retirees Follow Him? <a href="https://247wallst.com/personal-finance/2026/11/26/dave-ramsey-is-66-and-owns-zero-bonds-should-retirees-follow-him/?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
-<li><strong>SPY</strong> — SPDR S&P 500 ETF (SPY) Sells $400.1 Million of Apple on Nov. 24 <a href="https://finance.yahoo.com/markets/stocks/articles/spdr-p-500-etf-spy-110357521.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
-<li><strong>SPY</strong> — Own Palo Alto Stock? Watch Its Deferred Revenue <a href="https://www.trefis.com/stock/panw/articles/629187/own-palo-alto-stock-watch-its-deferred-revenue/2026-11-26?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
-<li><strong>QQQ</strong> — Invesco QQQ Trust (QQQ) Buys $187.4 Million More Apple on Tuesday <a href="https://finance.yahoo.com/markets/stocks/articles/invesco-qqq-trust-qqq-buys-110402435.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
-<li><strong>QQQ</strong> — ETFs Are Buying SanDisk (SNDK) on Nov. 24 <a href="https://finance.yahoo.com/markets/stocks/articles/etfs-buying-sandisk-sndk-nov-110203043.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
-<li><strong>QQQ</strong> — Netflix (NFLX) Sees $21.5 Million in Net ETF Buying on Nov. 24 <a href="https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-sees-21-5-110142773.html?.tsrc=rss">↗</a> · Thu, 26 Nov 2026</li>
+<li><strong>QQQ</strong> — Exchange-Traded Funds Higher as US Equities Advance in Friday Trading <a href="https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-172712881.html?.tsrc=rss">↗</a> · Fri, 27 Nov 2026</li>
+<li><strong>QQQ</strong> — The Nasdaq Needs Two Huge Days to Dodge Its Worst November Since 2008 <a href="https://247wallst.com/investing/2026/11/27/the-nasdaq-needs-two-huge-days-to-dodge-its-worst-november-since-2008/?.tsrc=rss">↗</a> · Fri, 27 Nov 2026</li>
+<li><strong>QQQ</strong> — Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday Amid Technology Stock Rebound <a href="https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653942.html?.tsrc=rss">↗</a> · Fri, 27 Nov 2026</li>
 <li><strong>UPRO</strong> — UPRO: The One Rule You Need to Know Before Buying This 3X S&P 500 ETF <a href="https://247wallst.com/investing/etf/2026/07/27/upro-the-one-rule-you-need-to-know-before-buying-this-3x-sp-500-etf/?.tsrc=rss">↗</a> · Mon, 27 Jul 2026</li>
 <li><strong>UPRO</strong> — Leveraged ETFs in 2026: How They Work, the Best Funds, and the Risks You Can't Ignore <a href="http://www.etf.com/sections/news/leveraged-etfs-2026-how-they-work-best-funds-and-risks-you-cant-ignore?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss">↗</a> · Wed, 15 Jul 2026</li>
 <li><strong>UPRO</strong> — Analyst Reveals How $200 Billion in Leveraged ETFs Could Amplify the Next Market Selloff <a href="https://247wallst.com/investing/2026/07/10/analyst-reveals-how-200-billion-in-leveraged-etfs-could-amplify-the-next-market-selloff/?.tsrc=rss">↗</a> · Fri, 10 Jul 2026</li>
+<li><strong>TQQQ</strong> — Proshares Trust (TQQQ) Adds Apple and Microsoft on Nov. 25 <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-adds-apple-110356101.html?.tsrc=rss">↗</a> · Fri, 27 Nov 2026</li>
 <li><strong>TQQQ</strong> — Proshares Trust (TQQQ) Sells Apple and Nvidia on Nov. 23 <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-sells-apple-110547396.html?.tsrc=rss">↗</a> · Wed, 25 Nov 2026</li>
 <li><strong>TQQQ</strong> — What ProShares Trust (TQQQ) Bought: Apple Leads on Friday <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110432486.html?.tsrc=rss">↗</a> · Tue, 24 Nov 2026</li>
-<li><strong>TQQQ</strong> — What Proshares Trust (TQQQ) Bought: Apple Leads on Nov. 19 <a href="https://finance.yahoo.com/markets/stocks/articles/proshares-trust-tqqq-bought-apple-110504306.html?.tsrc=rss">↗</a> · Mon, 23 Nov 2026</li>
 <br>
 <hr>
 <br>
