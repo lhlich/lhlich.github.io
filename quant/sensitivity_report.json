@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T08:01:25",
+  "generated_at": "2026-11-30T14:31:29",
   "baseline_date": "2026-11-30",
-  "baseline_vix": 23.32,
+  "baseline_vix": 21.96,
   "risk_stage": "Crisis Watch",
   "latest_prices": {
-    "SPY": 731.45,
-    "QQQ": 656.88,
-    "UPRO": 123.94,
-    "TQQQ": 50.2
+    "SPY": 732.92,
+    "QQQ": 658.15,
+    "UPRO": 124.26,
+    "TQQQ": 50.37
   },
   "scenarios": [
     {
