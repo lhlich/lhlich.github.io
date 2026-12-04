@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T14:31:26",
+  "generated_at": "2026-12-04T14:31:26",
   "current_stage": "Crisis Watch",
   "latest": {
-    "date": "2026-12-03",
-    "vix": 18.46,
-    "risk_score": 76.0,
+    "date": "2026-12-04",
+    "vix": 21.67,
+    "risk_score": 84.8,
     "vol_regime": "Elevated vol",
     "trend_regime": "Bearish",
     "composite_regime": "Stress",
-    "SPY_drawdown_252_pct": -5.1,
-    "QQQ_drawdown_252_pct": -11.5,
-    "SPY_days_below_ma21": 0,
-    "QQQ_days_below_ma21": 0
+    "SPY_drawdown_252_pct": -6.5,
+    "QQQ_drawdown_252_pct": -13.9,
+    "SPY_days_below_ma21": 1,
+    "QQQ_days_below_ma21": 1
   },
   "active_triggers": [
     "Regime model crisis watch: risk score >= 75"
