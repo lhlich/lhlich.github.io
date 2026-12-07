@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-07T08:01:29",
+  "generated_at": "2026-12-07T14:31:26",
   "archive_path": "option_chain_archive\\2026-12-07\\chains.csv",
   "snapshot_date": "2026-12-07",
   "rows": 2757,
-  "bid_ask_mid_rows": 2511,
-  "bid_ask_mid_pct": 91.1,
+  "bid_ask_mid_rows": 2468,
+  "bid_ask_mid_pct": 89.5,
   "candidate_count": 18,
   "candidate_bid_ask_count": 18,
-  "candidate_tradeable_count": 13,
+  "candidate_tradeable_count": 11,
   "quality_by_ticker": [
     {
       "ticker": "QQQ",
       "rows": 1285,
       "puts": 630,
       "calls": 655,
-      "bid_ask_mid_rows": 1161,
-      "last_price_rows": 124,
-      "bid_ask_mid_pct": 90.4,
-      "median_spread_pct": 2.46,
+      "bid_ask_mid_rows": 1137,
+      "last_price_rows": 148,
+      "bid_ask_mid_pct": 88.5,
+      "median_spread_pct": 3.08,
       "median_open_interest": 177,
-      "median_volume": 9
+      "median_volume": 18
     },
     {
       "ticker": "SPY",
       "rows": 1010,
       "puts": 470,
       "calls": 540,
-      "bid_ask_mid_rows": 933,
-      "last_price_rows": 77,
-      "bid_ask_mid_pct": 92.4,
-      "median_spread_pct": 2.32,
+      "bid_ask_mid_rows": 915,
+      "last_price_rows": 95,
+      "bid_ask_mid_pct": 90.6,
+      "median_spread_pct": 3.79,
       "median_open_interest": 398.5,
-      "median_volume": 26.5
+      "median_volume": 75.0
     },
     {
       "ticker": "TQQQ",
@@ -41,19 +41,19 @@
       "bid_ask_mid_rows": 257,
       "last_price_rows": 21,
       "bid_ask_mid_pct": 92.4,
-      "median_spread_pct": 10.29,
+      "median_spread_pct": 20.41,
       "median_open_interest": 97.5,
-      "median_volume": 13.0
+      "median_volume": 25.0
     },
     {
       "ticker": "UPRO",
       "rows": 184,
       "puts": 93,
       "calls": 91,
-      "bid_ask_mid_rows": 160,
-      "last_price_rows": 24,
-      "bid_ask_mid_pct": 87.0,
-      "median_spread_pct": 35.78,
+      "bid_ask_mid_rows": 159,
+      "last_price_rows": 25,
+      "bid_ask_mid_pct": 86.4,
+      "median_spread_pct": 37.21,
       "median_open_interest": 22.0,
       "median_volume": 2.0
     }

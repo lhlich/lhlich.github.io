@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T08:01:31",
+  "generated_at": "2026-12-07T14:31:28",
   "current_stage": "Crisis Watch",
   "latest": {
     "date": "2026-12-07",
-    "vix": 23.0,
+    "vix": 23.26,
     "risk_score": 86.6,
     "vol_regime": "Elevated vol",
     "trend_regime": "Bearish",
