@@ -1,22 +1,20 @@
 {
-  "generated_at": "2026-12-07T14:31:28",
+  "generated_at": "2026-12-08T14:31:27",
   "current_stage": "Crisis Watch",
   "latest": {
-    "date": "2026-12-07",
-    "vix": 23.26,
-    "risk_score": 86.6,
+    "date": "2026-12-08",
+    "vix": 21.83,
+    "risk_score": 86.8,
     "vol_regime": "Elevated vol",
     "trend_regime": "Bearish",
     "composite_regime": "Stress",
-    "SPY_drawdown_252_pct": -7.4,
-    "QQQ_drawdown_252_pct": -15.2,
-    "SPY_days_below_ma21": 2,
-    "QQQ_days_below_ma21": 2
+    "SPY_drawdown_252_pct": -7.0,
+    "QQQ_drawdown_252_pct": -14.5,
+    "SPY_days_below_ma21": 3,
+    "QQQ_days_below_ma21": 3
   },
   "active_triggers": [
-    "Caution: VIX >= 22",
-    "Regime model crisis watch: risk score >= 75",
-    "Drawdown trigger: SPY <= -10% or QQQ <= -15% from 52w high"
+    "Regime model crisis watch: risk score >= 75"
   ],
   "current_rule": {
     "entry": "No new entries until volatility and trend stabilize.",
