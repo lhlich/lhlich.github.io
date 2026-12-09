@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T14:31:27",
-  "baseline_date": "2026-12-08",
-  "baseline_vix": 21.83,
+  "generated_at": "2026-12-09T14:31:28",
+  "baseline_date": "2026-12-09",
+  "baseline_vix": 20.73,
   "risk_stage": "Crisis Watch",
   "latest_prices": {
-    "SPY": 724.36,
-    "QQQ": 649.73,
-    "UPRO": 119.93,
-    "TQQQ": 48.19
+    "SPY": 724.75,
+    "QQQ": 653.69,
+    "UPRO": 119.99,
+    "TQQQ": 49.12
   },
   "scenarios": [
     {
@@ -72,7 +72,7 @@
     }
   ],
   "summary": {
-    "candidate_count": 10,
+    "candidate_count": 9,
     "eligible_candidates": 0,
     "robust_candidates": 0,
     "watch_candidates": 0,
