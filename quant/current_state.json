@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T08:01:39.156177",
+  "generated": "2026-12-14T14:32:46.861930",
   "vix": {
-    "latest": 22.24,
+    "latest": 24.61,
     "date": "2026-12-14",
-    "avg_4w": 24.17,
-    "trend": "Falling"
+    "avg_4w": 24.29,
+    "trend": "Rising"
   },
   "regime": "2025+",
   "circuit_breaker": {
@@ -33,10 +33,10 @@
   },
   "recommendation": "Low vol regime (2025+). Favor SPY/QQQ with 50% position sizes.",
   "prices": {
-    "SPY": 708.2899780273438,
-    "QQQ": 645.530029296875,
-    "UPRO": 111.51000213623047,
-    "TQQQ": 47.0
+    "SPY": 697.4299926757812,
+    "QQQ": 631.7999877929688,
+    "UPRO": 106.43000030517578,
+    "TQQQ": 44.060001373291016
   },
   "top_picks": [],
   "latest_brief": {
@@ -45,36 +45,36 @@
   },
   "regime_model": {
     "date": "2026-12-14",
-    "vix": 22.24,
-    "vix_ma21": 24.1148,
-    "vix_ma63": 19.6651,
-    "vix_z63": 0.5713,
-    "vix_rank_252": 84.5238,
-    "SPY_close": 708.29,
-    "SPY_ma21_ratio": -0.0224,
-    "SPY_ma50_ratio": -0.0527,
-    "SPY_ma200_ratio": -0.0342,
-    "SPY_drawdown_252_pct": -9.0875,
-    "SPY_rv21_pct": 27.0877,
+    "vix": 24.61,
+    "vix_ma21": 24.2276,
+    "vix_ma63": 19.7027,
+    "vix_z63": 1.0813,
+    "vix_rank_252": 90.0794,
+    "SPY_close": 697.43,
+    "SPY_ma21_ratio": -0.0367,
+    "SPY_ma50_ratio": -0.067,
+    "SPY_ma200_ratio": -0.0489,
+    "SPY_drawdown_252_pct": -10.4815,
+    "SPY_rv21_pct": 27.0833,
     "SPY_days_below_ma21": 7,
-    "QQQ_close": 645.53,
-    "QQQ_ma21_ratio": -0.0085,
-    "QQQ_ma50_ratio": -0.0598,
-    "QQQ_ma200_ratio": -0.0583,
-    "QQQ_drawdown_252_pct": -15.0238,
-    "QQQ_rv21_pct": 40.9298,
+    "QQQ_close": 631.8,
+    "QQQ_ma21_ratio": -0.0287,
+    "QQQ_ma50_ratio": -0.0795,
+    "QQQ_ma200_ratio": -0.0782,
+    "QQQ_drawdown_252_pct": -16.8312,
+    "QQQ_rv21_pct": 40.8953,
     "QQQ_days_below_ma21": 7,
-    "risk_score": 90.8,
+    "risk_score": 93.0,
     "vol_regime": "Elevated vol",
     "trend_regime": "Bearish",
     "composite_regime": "Stress"
   },
   "sensitivity": {
-    "generated_at": "2026-12-14T08:01:29",
+    "generated_at": "2026-12-14T14:32:36",
     "baseline_date": "2026-12-14",
-    "baseline_vix": 22.24,
+    "baseline_vix": 24.61,
     "summary": {
-      "candidate_count": 10,
+      "candidate_count": 9,
       "eligible_candidates": 0,
       "robust_candidates": 0,
       "watch_candidates": 0,
@@ -85,17 +85,17 @@
     "vix_shift_top_picks": {}
   },
   "crash_playbook": {
-    "generated_at": "2026-12-14T08:01:28",
+    "generated_at": "2026-12-14T14:32:36",
     "current_stage": "Crisis Watch",
     "latest": {
       "date": "2026-12-14",
-      "vix": 22.24,
-      "risk_score": 90.8,
+      "vix": 24.61,
+      "risk_score": 93.0,
       "vol_regime": "Elevated vol",
       "trend_regime": "Bearish",
       "composite_regime": "Stress",
-      "SPY_drawdown_252_pct": -9.1,
-      "QQQ_drawdown_252_pct": -15.0,
+      "SPY_drawdown_252_pct": -10.5,
+      "QQQ_drawdown_252_pct": -16.8,
       "SPY_days_below_ma21": 7,
       "QQQ_days_below_ma21": 7
     },
@@ -134,13 +134,13 @@
     ]
   },
   "model_health": {
-    "generated_at": "2026-12-14T08:01:33",
+    "generated_at": "2026-12-14T14:32:40",
     "status": "warning",
     "errors": [],
     "warnings": [
-      "regime model is Stress with risk score 90.8",
-      "wide option spreads: UPRO 14DTE 5%OTM",
-      "low option open interest: UPRO 14DTE 0%OTM, UPRO 14DTE 5%OTM, TQQQ 7DTE 0%OTM, TQQQ 7DTE 5%OTM",
+      "regime model is Stress with risk score 93.0",
+      "wide option spreads: UPRO 14DTE 0%OTM, UPRO 14DTE 5%OTM, TQQQ 7DTE 0%OTM, TQQQ 7DTE 5%OTM, TQQQ 14DTE 5%OTM",
+      "low option open interest: UPRO 14DTE 0%OTM, TQQQ 7DTE 5%OTM",
       "crash playbook stage is Crisis Watch"
     ],
     "metrics": {
@@ -150,7 +150,7 @@
         "2026-12-14"
       ],
       "backtest_trades": 6573,
-      "calibration_avg_abs_error_pct": 15.12,
+      "calibration_avg_abs_error_pct": 18.62,
       "sensitivity_robust_candidates": 0,
       "sensitivity_watch_candidates": 0,
       "sensitivity_fragile_candidates": 0,
@@ -158,60 +158,60 @@
     }
   },
   "option_chain_archive": {
-    "generated_at": "2026-12-14T08:01:26",
+    "generated_at": "2026-12-14T14:32:33",
     "snapshot_date": "2026-12-14",
     "rows": 3206,
-    "bid_ask_mid_rows": 2709,
-    "bid_ask_mid_pct": 84.5,
+    "bid_ask_mid_rows": 2566,
+    "bid_ask_mid_pct": 80.0,
     "candidate_count": 18,
     "candidate_bid_ask_count": 18,
-    "candidate_tradeable_count": 14,
+    "candidate_tradeable_count": 13,
     "quality_by_ticker": [
       {
         "ticker": "QQQ",
         "rows": 1132,
         "puts": 548,
         "calls": 584,
-        "bid_ask_mid_rows": 1010,
-        "last_price_rows": 122,
-        "bid_ask_mid_pct": 89.2,
-        "median_spread_pct": 2.86,
+        "bid_ask_mid_rows": 907,
+        "last_price_rows": 225,
+        "bid_ask_mid_pct": 80.1,
+        "median_spread_pct": 3.96,
         "median_open_interest": 208.5,
-        "median_volume": 7.5
+        "median_volume": 14.0
       },
       {
         "ticker": "SPY",
         "rows": 1255,
         "puts": 564,
         "calls": 691,
-        "bid_ask_mid_rows": 1053,
-        "last_price_rows": 202,
-        "bid_ask_mid_pct": 83.9,
-        "median_spread_pct": 3.43,
+        "bid_ask_mid_rows": 1040,
+        "last_price_rows": 215,
+        "bid_ask_mid_pct": 82.9,
+        "median_spread_pct": 4.46,
         "median_open_interest": 568,
-        "median_volume": 11
+        "median_volume": 34
       },
       {
         "ticker": "TQQQ",
         "rows": 557,
         "puts": 285,
         "calls": 272,
-        "bid_ask_mid_rows": 443,
-        "last_price_rows": 114,
-        "bid_ask_mid_pct": 79.5,
-        "median_spread_pct": 11.82,
+        "bid_ask_mid_rows": 418,
+        "last_price_rows": 139,
+        "bid_ask_mid_pct": 75.0,
+        "median_spread_pct": 23.58,
         "median_open_interest": 325,
-        "median_volume": 6
+        "median_volume": 14
       },
       {
         "ticker": "UPRO",
         "rows": 262,
         "puts": 127,
         "calls": 135,
-        "bid_ask_mid_rows": 203,
-        "last_price_rows": 59,
-        "bid_ask_mid_pct": 77.5,
-        "median_spread_pct": 17.01,
+        "bid_ask_mid_rows": 201,
+        "last_price_rows": 61,
+        "bid_ask_mid_pct": 76.7,
+        "median_spread_pct": 20.22,
         "median_open_interest": 27.0,
         "median_volume": 2.0
       }
